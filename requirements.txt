@@ -3,3 +3,4 @@ numpy
 matplotlib
 pytest
 scikit-image
+ipykernel
